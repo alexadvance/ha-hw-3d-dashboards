@@ -1,0 +1,41 @@
+# Identifiants fictifs : remplacez les valeurs par vos entités.
+type: custom:synology-nas-card
+title: Mon NAS
+# Entités update des logiciels de ce NAS uniquement.
+update_entities: []
+entities:
+  cpu: sensor.example_nas_cpu
+  cpuUser: sensor.example_nas_cpu_user
+  cpuSystem: sensor.example_nas_cpu_system
+  cpuOther: sensor.example_nas_cpu_other
+  load1: sensor.example_nas_load1
+  load5: sensor.example_nas_load5
+  load15: sensor.example_nas_load15
+  ram: sensor.example_nas_ram
+  ramFree: sensor.example_nas_ram_free
+  ramTotal: sensor.example_nas_ram_total
+  ramSize: sensor.example_nas_ram_size
+  cache: sensor.example_nas_cache
+  swapFree: sensor.example_nas_swap_free
+  swapTotal: sensor.example_nas_swap_total
+  temperature: sensor.example_nas_temperature
+  volume: sensor.example_nas_volume
+  total: sensor.example_nas_total
+  used: sensor.example_nas_used
+  occupancy: sensor.example_nas_occupancy
+  diskAverage: sensor.example_nas_disk_average
+  rx: sensor.example_nas_rx
+  tx: sensor.example_nas_tx
+  fan: select.example_nas_fan
+  security: binary_sensor.example_nas_security
+  dsm: update.example_nas_dsm
+  disk1State: sensor.example_nas_disk1_state
+  disk1Smart: sensor.example_nas_disk1_smart
+  disk1Temperature: sensor.example_nas_disk1_temperature
+  disk1BadSectors: binary_sensor.example_nas_disk1_bad_sectors
+  disk1Life: binary_sensor.example_nas_disk1_life
+  disk2State: sensor.example_nas_disk2_state
+  disk2Smart: sensor.example_nas_disk2_smart
+  disk2Temperature: sensor.example_nas_disk2_temperature
+  disk2BadSectors: binary_sensor.example_nas_disk2_bad_sectors
+  disk2Life: binary_sensor.example_nas_disk2_life

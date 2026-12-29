@@ -1,0 +1,8 @@
+# Dans la liste des ressources du tableau de bord ; si vous gérez les ressources
+# dans configuration.yaml, placer cette liste sous lovelace: puis resources:.
+- url: /local/ha-3d/nuc/nuc-server-card.js?v=0.1.0
+  type: module
+- url: /local/ha-3d/freebox/freebox-card.js?v=0.1.0
+  type: module
+- url: /local/ha-3d/nas/synology-nas-card.js?v=0.1.0
+  type: module

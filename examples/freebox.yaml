@@ -1,0 +1,24 @@
+# Identifiants fictifs : remplacez les valeurs par vos entités.
+type: custom:freebox-card
+title: Ma Freebox
+ssid: "Mon Wi-Fi"
+# Liste volontaire : aucun appareil découvert automatiquement.
+tracker_entities: []
+entities:
+  cpu: sensor.example_freebox_cpu
+  board: sensor.example_freebox_board
+  fan: sensor.example_freebox_fan
+  down: sensor.example_freebox_down
+  up: sensor.example_freebox_up
+  connection: sensor.example_freebox_connection
+  capacityDown: sensor.example_freebox_capacity_down
+  capacityUp: sensor.example_freebox_capacity_up
+  wifi: switch.example_freebox_wifi
+  repeater: device_tracker.example_freebox_repeater
+  box: device_tracker.example_freebox_box
+  ethernet1Link: binary_sensor.example_freebox_ethernet1_link
+  ethernet1Speed: sensor.example_freebox_ethernet1_speed
+  ethernet2Link: binary_sensor.example_freebox_ethernet2_link
+  ethernet2Speed: sensor.example_freebox_ethernet2_speed
+  ethernet3Link: binary_sensor.example_freebox_ethernet3_link
+  ethernet3Speed: sensor.example_freebox_ethernet3_speed

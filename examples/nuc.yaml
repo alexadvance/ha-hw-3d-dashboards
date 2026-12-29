@@ -1,0 +1,27 @@
+# Identifiants fictifs : remplacez les valeurs par vos entités.
+type: custom:nuc-server-card
+title: Mon serveur
+entities:
+  cpu: sensor.example_nuc_cpu
+  temperature: sensor.example_nuc_temperature
+  memory: sensor.example_nuc_memory
+  memoryUsed: sensor.example_nuc_memory_used
+  memoryFree: sensor.example_nuc_memory_free
+  diskTotal: sensor.example_nuc_disk_total
+  diskUsed: sensor.example_nuc_disk_used
+  diskFree: sensor.example_nuc_disk_free
+  rx: sensor.example_nuc_rx
+  tx: sensor.example_nuc_tx
+  received: sensor.example_nuc_received
+  sent: sensor.example_nuc_sent
+  boot: sensor.example_nuc_boot
+  backup: sensor.example_nuc_backup
+  nextBackup: sensor.example_nuc_next_backup
+  backupState: sensor.example_nuc_backup_state
+  coreUpdate: update.example_nuc_core_update
+  osUpdate: update.example_nuc_os_update
+  supervisorUpdate: update.example_nuc_supervisor_update
+  coreCpu: sensor.example_nuc_core_cpu
+  coreMemory: sensor.example_nuc_core_memory
+  supervisorCpu: sensor.example_nuc_supervisor_cpu
+  supervisorMemory: sensor.example_nuc_supervisor_memory

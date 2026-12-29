@@ -1,0 +1,101 @@
+title: Équipements 3D
+views:
+  - title: nuc
+    path: nuc
+    panel: true
+    cards:
+      - type: custom:nuc-server-card
+        title: Mon serveur
+        entities:
+          cpu: sensor.example_nuc_cpu
+          temperature: sensor.example_nuc_temperature
+          memory: sensor.example_nuc_memory
+          memoryUsed: sensor.example_nuc_memory_used
+          memoryFree: sensor.example_nuc_memory_free
+          diskTotal: sensor.example_nuc_disk_total
+          diskUsed: sensor.example_nuc_disk_used
+          diskFree: sensor.example_nuc_disk_free
+          rx: sensor.example_nuc_rx
+          tx: sensor.example_nuc_tx
+          received: sensor.example_nuc_received
+          sent: sensor.example_nuc_sent
+          boot: sensor.example_nuc_boot
+          backup: sensor.example_nuc_backup
+          nextBackup: sensor.example_nuc_next_backup
+          backupState: sensor.example_nuc_backup_state
+          coreUpdate: update.example_nuc_core_update
+          osUpdate: update.example_nuc_os_update
+          supervisorUpdate: update.example_nuc_supervisor_update
+          coreCpu: sensor.example_nuc_core_cpu
+          coreMemory: sensor.example_nuc_core_memory
+          supervisorCpu: sensor.example_nuc_supervisor_cpu
+          supervisorMemory: sensor.example_nuc_supervisor_memory
+  - title: freebox
+    path: freebox
+    panel: true
+    cards:
+      - type: custom:freebox-card
+        title: Ma Freebox
+        ssid: "Mon Wi-Fi"
+        tracker_entities: []
+        entities:
+          cpu: sensor.example_freebox_cpu
+          board: sensor.example_freebox_board
+          fan: sensor.example_freebox_fan
+          down: sensor.example_freebox_down
+          up: sensor.example_freebox_up
+          connection: sensor.example_freebox_connection
+          capacityDown: sensor.example_freebox_capacity_down
+          capacityUp: sensor.example_freebox_capacity_up
+          wifi: switch.example_freebox_wifi
+          repeater: device_tracker.example_freebox_repeater
+          box: device_tracker.example_freebox_box
+          ethernet1Link: binary_sensor.example_freebox_ethernet1_link
+          ethernet1Speed: sensor.example_freebox_ethernet1_speed
+          ethernet2Link: binary_sensor.example_freebox_ethernet2_link
+          ethernet2Speed: sensor.example_freebox_ethernet2_speed
+          ethernet3Link: binary_sensor.example_freebox_ethernet3_link
+          ethernet3Speed: sensor.example_freebox_ethernet3_speed
+  - title: nas
+    path: nas
+    panel: true
+    cards:
+      - type: custom:synology-nas-card
+        title: Mon NAS
+        update_entities: []
+        entities:
+          cpu: sensor.example_nas_cpu
+          cpuUser: sensor.example_nas_cpu_user
+          cpuSystem: sensor.example_nas_cpu_system
+          cpuOther: sensor.example_nas_cpu_other
+          load1: sensor.example_nas_load1
+          load5: sensor.example_nas_load5
+          load15: sensor.example_nas_load15
+          ram: sensor.example_nas_ram
+          ramFree: sensor.example_nas_ram_free
+          ramTotal: sensor.example_nas_ram_total
+          ramSize: sensor.example_nas_ram_size
+          cache: sensor.example_nas_cache
+          swapFree: sensor.example_nas_swap_free
+          swapTotal: sensor.example_nas_swap_total
+          temperature: sensor.example_nas_temperature
+          volume: sensor.example_nas_volume
+          total: sensor.example_nas_total
+          used: sensor.example_nas_used
+          occupancy: sensor.example_nas_occupancy
+          diskAverage: sensor.example_nas_disk_average
+          rx: sensor.example_nas_rx
+          tx: sensor.example_nas_tx
+          fan: select.example_nas_fan
+          security: binary_sensor.example_nas_security
+          dsm: update.example_nas_dsm
+          disk1State: sensor.example_nas_disk1_state
+          disk1Smart: sensor.example_nas_disk1_smart
+          disk1Temperature: sensor.example_nas_disk1_temperature
+          disk1BadSectors: binary_sensor.example_nas_disk1_bad_sectors
+          disk1Life: binary_sensor.example_nas_disk1_life
+          disk2State: sensor.example_nas_disk2_state
+          disk2Smart: sensor.example_nas_disk2_smart
+          disk2Temperature: sensor.example_nas_disk2_temperature
+          disk2BadSectors: binary_sensor.example_nas_disk2_bad_sectors
+          disk2Life: binary_sensor.example_nas_disk2_life
